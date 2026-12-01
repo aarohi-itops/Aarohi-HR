@@ -28,6 +28,7 @@ import ad44 from "@/assets/Jobs/ad44.jpg";
 import ad45 from "@/assets/Jobs/ad45.jpg";
 import ad46 from "@/assets/Jobs/ad46.jpg";
 import ad47 from "@/assets/Jobs/ad47.jpg";
+import ad48 from "@/assets/Jobs/ad48.jpg";
 
 // import ad1 from "@/assets/Jobs/ad1.png";
 // import ad10 from "@/assets/Jobs/ad10.jpeg";
@@ -66,6 +67,40 @@ export interface Job {
 }
 
 const jobsData: Job[] = [
+
+      {
+    id: 59,
+    company: "ERO CHRISTOFOROU Private Employment | Mavromatis Employment Bureau Ltd",
+    location: "Cyprus",
+    salary: "Euro 700-750",
+    title: "Employee",
+    type: "Full-time",
+    employees: "0 males, 16 females (16 total)",
+    imageUrl: ad48,
+    description:
+      "ERO CHRISTOFOROU Private Employment | Mavromatis Employment Bureau Ltd is recruiting employee in Cyprus. This is an excellent opportunity for individuals seeking employment in Cyprus. Salary: Euro 700-750 per month. Application deadline: 9 December 2026.",
+    responsibilities: [
+      "Perform assigned duties as per position requirements",
+      "Maintain professional standards",
+      "Contribute to team objectives",
+      "Follow company policies and procedures",
+      "Ensure high quality of work",
+    ],
+    requirements: [
+      "Reliability and trustworthiness",
+      "Good work ethic and attention to detail",
+      "Ability to work in a team environment",
+      "Professional demeanor",
+    ],
+    PerksAndBenefits: [
+      "Monthly salary: Euro 700-750",
+      "Employment in Cyprus",
+      "Stable employment contract",
+      "Professional work environment",
+      "LT. No.: 331934, 328225",
+      "Application deadline: 9 December 2026",
+    ],
+  },
 
       {
     id: 58,
