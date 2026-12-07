@@ -29,6 +29,7 @@ import ad45 from "@/assets/Jobs/ad45.jpg";
 import ad46 from "@/assets/Jobs/ad46.jpg";
 import ad47 from "@/assets/Jobs/ad47.jpg";
 import ad48 from "@/assets/Jobs/ad48.jpg";
+import ad49 from "@/assets/Jobs/ad49.jpg";
 
 // import ad1 from "@/assets/Jobs/ad1.png";
 // import ad10 from "@/assets/Jobs/ad10.jpeg";
@@ -67,6 +68,18 @@ export interface Job {
 }
 
 const jobsData: Job[] = [
+
+
+      {
+    id: 60,
+    company: "Result of Al Lebnanya Al Shamela Service Company",
+    location: "Qatar",
+    salary: "QAR 1000",
+    title: "Employee",
+    type: "Full-time",
+    employees: "200 males, 100 females (300 total)",
+    imageUrl: ad49,
+  },
 
       {
     id: 59,
