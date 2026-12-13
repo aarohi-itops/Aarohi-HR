@@ -30,6 +30,8 @@ import ad46 from "@/assets/Jobs/ad46.jpg";
 import ad47 from "@/assets/Jobs/ad47.jpg";
 import ad48 from "@/assets/Jobs/ad48.jpg";
 import ad49 from "@/assets/Jobs/ad49.jpg";
+import ad50 from "@/assets/Jobs/ad50.jpg";
+
 
 // import ad1 from "@/assets/Jobs/ad1.png";
 // import ad10 from "@/assets/Jobs/ad10.jpeg";
@@ -68,6 +70,39 @@ export interface Job {
 }
 
 const jobsData: Job[] = [
+  {
+    id: 61,
+    company: "ALSARH RECRUITMENT SOLE PROPRIETORSHIP L.L.C | LIFE STYLE FOR CLEANING & MAINTENANCE | STALAGMITE MANPOWER SERVICES LTD",
+    location: "UAE, Qatar & Cyprus",
+    salary: "AED: 1000 | QAR 1000 | Euro 700",
+    title: "Employee",
+    type: "Full-time",
+    employees: "242 males, 25 females (267 total)",
+    imageUrl: ad50,
+    description:
+      "ALSARH RECRUITMENT SOLE PROPRIETORSHIP L.L.C | LIFE STYLE FOR CLEANING & MAINTENANCE | STALAGMITE MANPOWER SERVICES LTD is recruiting employee in QAE, Qatar & Cyprus. This is an excellent opportunity for individuals seeking employment in the region. Salary: AED 1000| QAR 1000 | Euro 700 per month. Application deadline: 21 December 2026.",
+    responsibilities: [
+      "Perform assigned duties as per position requirements",
+      "Maintain professional standards",
+      "Contribute to team objectives",
+      "Follow company policies and procedures",
+      "Ensure high quality of work",
+    ],
+    requirements: [
+      "Reliability and trustworthiness",
+      "Good work ethic and attention to detail",
+      "Ability to work in a team environment",
+      "Professional demeanor",
+    ],
+    PerksAndBenefits: [
+      "Monthly salary: AED 1000| QAR 1000 | Euro 700",
+      "Employment in UAE, Qatar & Cyprus",
+      "Stable employment contract",
+      "Professional work environment",
+      "LT. No.: 335866, 346062, 335899",
+      "Application deadline: 21 December 2026",
+    ],
+  },
 
 
       {
